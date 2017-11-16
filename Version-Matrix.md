@@ -46,10 +46,10 @@
 
 #### Legend
 :white_check_mark: Implemented
-:vs: Changed/Replaced
+:vs: Changed
 :x: Not Implemented
-:+1: Will be implemented
-:+1: Deprecated
+:+1: Will implement
+:-1: Deprecated
 
 ## Iocage Versions --help output
 
