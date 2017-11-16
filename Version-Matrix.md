@@ -40,8 +40,8 @@
 | start      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
 | stop       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
 | uncap      | :white_check_mark:  | :x:                | :x:                |            |
-| update     | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec freebsd-update.sh {fetch,install}`       |
-| upgrade    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:  `exec freebsd-update.sh upgrade`     |
+| update     | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec freebsd-update {fetch,install}`       |
+| upgrade    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:  `exec freebsd-update upgrade`     |
 | version    | :white_check_mark:  | :vs:               | :vs:               |            |
 
 #### Legend
