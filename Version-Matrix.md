@@ -18,7 +18,7 @@
 | get        | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
 | help       | :white_check_mark:  | :vs:               | :vs:               |            |
 | import     | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
-| init-host  | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| init-host  | :white_check_mark:  | :x:                | :x:                | :-1:, multi-host not in scope |
 | inuse      | :white_check_mark:  | :x:                | :x:                | :-1:       |
 | limits     | :white_check_mark:  | :x:                | :x:                | :-1:       |
 | list       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
