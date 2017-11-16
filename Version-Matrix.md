@@ -20,7 +20,7 @@
 | import     | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
 | init-host  | :white_check_mark:  | :x:                | :x:                | :-1:, multi-host not in scope |
 | inuse      | :white_check_mark:  | :x:                | :x:                | :-1:       |
-| limits     | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| limits     | :white_check_mark:  | :x:                | :x:                | :-1:, done with `get`/`set` ||
 | list       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
 | migrate    | :x:                 | :white_check_mark: | :x:                | :+1:       |
 | package    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec pkg` instead   |
