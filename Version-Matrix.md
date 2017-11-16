@@ -17,7 +17,7 @@
 | fstab      | :white_check_mark: | :x:                 | :white_check_mark: |
 | fetch      | :white_check_mark: | :white_check_mark:  | :white_check_mark: |
 | get        | :white_check_mark: | :white_check_mark:  | :white_check_mark: |
-| help       | :x:                | :white_check_mark:  | :x:                |
+| help       | :vs:               | :white_check_mark:  | :vs:               |
 | import     | :white_check_mark: | :white_check_mark:  | :x:                |
 | init-host  | :x:                | :white_check_mark:  | :x:                |
 | inuse      | :x:                | :white_check_mark:  | :x:                |
@@ -43,7 +43,7 @@
 | uncap      | :x:                | :white_check_mark:  | :x:                |
 | update     | :white_check_mark: | :white_check_mark:  | :x:                |
 | upgrade    | :white_check_mark: | :white_check_mark:  | :x:                |
-| version    | :x:                | :white_check_mark:  | :x:                |
+| version    | :vs:               | :white_check_mark:  | :vs:               |
 
 ## Iocage Versions --help output
 
@@ -142,7 +142,7 @@ Commands:
   upgrade     Run freebsd-update to upgrade a specified...
 ```
 
-#### libiocage (https://github.com/iocage/libiocage/commit/e128741b0125b056eae05c03a9ab460179caffea)
+#### libiocage ([e128741](https://github.com/iocage/libiocage/commit/e128741b0125b056eae05c03a9ab460179caffea))
 ```
 Usage: iocage [OPTIONS] COMMAND [ARGS]...
 
