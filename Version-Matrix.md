@@ -1,49 +1,49 @@
 | feature    | python-iocage | iocage_legacy (UCL) | libiocage |
 |------------|---------------|---------------------|-----------|
-| activate   | Yes           | Yes                 | Yes       |
-| cap        | No            | Yes                 | No        |
-| chroot     | Yes           | Yes                 | No        |
-| clean      | Yes           | Yes                 | No        |
-| clone      | Yes           | Yes                 | No        |
-| console    | Yes           | Yes                 | Yes       |
-| create     | Yes           | Yes                 | Yes       |
-| deactivate | No            | Yes                 | No        |
-| defaults   | No            | Yes                 | No        |
-| destroy    | Yes           | Yes                 | Yes       |
-| df         | Yes           | Yes                 | No        |
-| exec       | Yes           | Yes                 | Yes       |
-| export     | Yes           | Yes                 | No        |
-| fetch      | Yes           | Yes                 | Yes       |
-| fstab      | Yes           | No                  | Yes       |
-| fetch      | Yes           | Yes                 | Yes       |
-| get        | Yes           | Yes                 | Yes       |
-| help       | No            | Yes                 | No        |
-| import     | Yes           | Yes                 | No        |
-| init-host  | No            | Yes                 | No        |
-| inuse      | No            | Yes                 | No        |
-| limits     | No            | Yes                 | No        |
-| list       | Yes           | Yes                 | Yes       |
-| migrate    | Yes           | No                  | No        |
-| package    | Yes           | Yes                 | Yes       |
-| promote    | No            | Yes                 | No        |
-| rcboot     | No            | Yes                 | No        |
-| rcshutdown | No            | Yes                 | No        |
-| record     | No            | Yes                 | No        |
-| reset      | No            | Yes                 | No        |
-| restart    | Yes           | Yes                 | Yes       |
-| rollback   | Yes           | Yes                 | No        |
-| runtime    | No            | Yes                 | No        |
-| set        | Yes           | Yes                 | Yes       |
-| show       | No            | Yes                 | No        |
-| snaplist   | Yes           | Yes                 | No        |
-| snapremove | Yes           | Yes                 | No        |
-| snapshot   | Yes           | Yes                 | No        |
-| start      | Yes           | Yes                 | Yes       |
-| stop       | Yes           | Yes                 | Yes       |
-| uncap      | No            | Yes                 | No        |
-| update     | Yes           | Yes                 | No        |
-| upgrade    | Yes           | Yes                 | No        |
-| version    | No            | Yes                 | No        |
+| activate   | [x]           | [x]                 | [x]       |
+| cap        | [ ]           | [x]                 | [ ]       |
+| chroot     | [x]           | [x]                 | [ ]       |
+| clean      | [x]           | [x]                 | [ ]       |
+| clone      | [x]           | [x]                 | [ ]       |
+| console    | [x]           | [x]                 | [x]       |
+| create     | [x]           | [x]                 | [x]       |
+| deactivate | [ ]           | [x]                 | [ ]       |
+| defaults   | [ ]           | [x]                 | [ ]       |
+| destroy    | [x]           | [x]                 | [x]       |
+| df         | [x]           | [x]                 | [ ]       |
+| exec       | [x]           | [x]                 | [x]       |
+| export     | [x]           | [x]                 | [ ]       |
+| fetch      | [x]           | [x]                 | [x]       |
+| fstab      | [x]           | [ ]                 | [x]       |
+| fetch      | [x]           | [x]                 | [x]       |
+| get        | [x]           | [x]                 | [x]       |
+| help       | [ ]           | [x]                 | [ ]       |
+| import     | [x]           | [x]                 | [ ]       |
+| init-host  | [ ]           | [x]                 | [ ]       |
+| inuse      | [ ]           | [x]                 | [ ]       |
+| limits     | [ ]           | [x]                 | [ ]       |
+| list       | [x]           | [x]                 | [x]       |
+| migrate    | [x]           | [ ]                 | [ ]       |
+| package    | [x]           | [x]                 | [x]       |
+| promote    | [ ]           | [x]                 | [ ]       |
+| rcboot     | [ ]           | [x]                 | [ ]       |
+| rcshutdown | [ ]           | [x]                 | [ ]       |
+| record     | [ ]           | [x]                 | [ ]       |
+| reset      | [ ]           | [x]                 | [ ]       |
+| restart    | [x]           | [x]                 | [x]       |
+| rollback   | [x]           | [x]                 | [ ]       |
+| runtime    | [ ]           | [x]                 | [ ]       |
+| set        | [x]           | [x]                 | [x]       |
+| show       | [ ]           | [x]                 | [ ]       |
+| snaplist   | [x]           | [x]                 | [ ]       |
+| snapremove | [x]           | [x]                 | [ ]       |
+| snapshot   | [x]           | [x]                 | [ ]       |
+| start      | [x]           | [x]                 | [x]       |
+| stop       | [x]           | [x]                 | [x]       |
+| uncap      | [ ]           | [x]                 | [ ]       |
+| update     | [x]           | [x]                 | [ ]       |
+| upgrade    | [x]           | [x]                 | [ ]       |
+| version    | [ ]           | [x]                 | [ ]       |
 
 ## Iocage Versions --help output
 
