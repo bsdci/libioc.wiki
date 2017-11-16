@@ -44,6 +44,13 @@
 | upgrade    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:  `exec freebsd-update.sh upgrade`     |
 | version    | :white_check_mark:  | :vs:               | :vs:               |            |
 
+#### Legend
+:white_check_mark: Implemented
+:vs: Changed/Replaced
+:x: Not Implemented
+:+1: Will be implemented
+:+1: Deprecated
+
 ## Iocage Versions --help output
 
 #### iocage_legacy 1.7.4 (2016/02/17)
