@@ -1,49 +1,48 @@
-| feature    | iocage_legacy       | python-iocage      | libiocage          |
-|------------|---------------------|--------------------|--------------------|
-| activate   | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| cap        | :white_check_mark:  | :x:                | :x:                |
-| chroot     | :white_check_mark:  | :white_check_mark: | :x:                |
-| clean      | :white_check_mark:  | :white_check_mark: | :x:                |
-| clone      | :white_check_mark:  | :white_check_mark: | :x:                |
-| console    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| create     | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| deactivate | :white_check_mark:  | :x:                | :x:                |
-| defaults   | :white_check_mark:  | :x:                | :x:                |
-| destroy    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| df         | :white_check_mark:  | :white_check_mark: | :x:                |
-| exec       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| export     | :white_check_mark:  | :white_check_mark: | :x:                |
-| fetch      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| fstab      | :x:                 | :white_check_mark: | :white_check_mark: |
-| fetch      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| get        | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| help       | :white_check_mark:  | :vs:               | :vs:               |
-| import     | :white_check_mark:  | :white_check_mark: | :x:                |
-| init-host  | :white_check_mark:  | :x:                | :x:                |
-| inuse      | :white_check_mark:  | :x:                | :x:                |
-| limits     | :white_check_mark:  | :x:                | :x:                |
-| list       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| migrate    | :x:                 | :white_check_mark: | :x:                |
-| package    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| promote    | :white_check_mark:  | :x:                | :x:                |
-| rcboot     | :white_check_mark:  | :x:                | :x:                |
-| rcshutdown | :white_check_mark:  | :x:                | :x:                |
-| record     | :white_check_mark:  | :x:                | :x:                |
-| reset      | :white_check_mark:  | :x:                | :x:                |
-| restart    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| rollback   | :white_check_mark:  | :white_check_mark: | :x:                |
-| runtime    | :white_check_mark:  | :x:                | :x:                |
-| set        | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| show       | :white_check_mark:  | :x:                | :x:                |
-| snaplist   | :white_check_mark:  | :white_check_mark: | :x:                |
-| snapremove | :white_check_mark:  | :white_check_mark: | :x:                |
-| snapshot   | :white_check_mark:  | :white_check_mark: | :x:                |
-| start      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| stop       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |
-| uncap      | :white_check_mark:  | :x:                | :x:                |
-| update     | :white_check_mark:  | :white_check_mark: | :x:                |
-| upgrade    | :white_check_mark:  | :white_check_mark: | :x:                |
-| version    | :white_check_mark:  | :vs:               | :vs:               |
+| feature    | iocage_legacy       | python-iocage      | libiocage          | planned    |
+|------------|---------------------|--------------------|--------------------|------------|
+| activate   | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| cap        | :white_check_mark:  | :x:                | :x:                | :-1:, set will live-update |
+| chroot     | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, security risk        |
+| clean      | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, too dangerous        |
+| clone      | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| console    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| create     | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| deactivate | :white_check_mark:  | :x:                | :x:                | :+1:, required for multi-pool support |
+| defaults   | :white_check_mark:  | :vs:               | :vs:               |            |
+| destroy    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| df         | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| exec       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| export     | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| fetch      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| fstab      | :x:                 | :white_check_mark: | :white_check_mark: |            |
+| get        | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| help       | :white_check_mark:  | :vs:               | :vs:               |            |
+| import     | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| init-host  | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| inuse      | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| limits     | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| list       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| migrate    | :x:                 | :white_check_mark: | :x:                | :+1:       |
+| package    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec pkg` instead   |
+| promote    | :white_check_mark:  | :x:                | :x:                | :+1:, required for `clone` |
+| rcboot     | :white_check_mark:  | :x:                | :vs:               | `start --rc`  |
+| rcshutdown | :white_check_mark:  | :x:                | :vs:               | `stop --rc`   |
+| record     | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| reset      | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| restart    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| rollback   | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| runtime    | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| set        | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| show       | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| snaplist   | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| snapremove | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| snapshot   | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
+| start      | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| stop       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
+| uncap      | :white_check_mark:  | :x:                | :x:                |            |
+| update     | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec freebsd-update.sh {fetch,install}`       |
+| upgrade    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:  `exec freebsd-update.sh upgrade`     |
+| version    | :white_check_mark:  | :vs:               | :vs:               |            |
 
 ## Iocage Versions --help output
 
