@@ -1,6 +1,49 @@
-| feature    | python-iocage | iocage_legacy (UCL) | iocage_legacy (ZFS Properties) | libiocage |
-|------------|---------------|---------------------|--------------------------------|-----------|
-| activate   | Yes           | Yes                 | Yes                            | Yes       |
+| feature    | python-iocage | iocage_legacy (UCL) | libiocage |
+|------------|---------------|---------------------|-----------|
+| activate   | Yes           | Yes                 | Yes       |
+| cap        | No            | Yes                 | No        |
+| chroot     | Yes           | Yes                 | No        |
+| clean      | Yes           | Yes                 | No        |
+| clone      | Yes           | Yes                 | No        |
+| console    | Yes           | Yes                 | Yes       |
+| create     | Yes           | Yes                 | Yes       |
+| deactivate | No            | Yes                 | No        |
+| defaults   | No            | Yes                 | No        |
+| destroy    | Yes           | Yes                 | Yes       |
+| df         | Yes           | Yes                 | No        |
+| exec       | Yes           | Yes                 | Yes       |
+| export     | Yes           | Yes                 | No        |
+| fetch      | Yes           | Yes                 | Yes       |
+| fstab      | Yes           | No                  | Yes       |
+| fetch      | Yes           | Yes                 | Yes       |
+| get        | Yes           | Yes                 | Yes       |
+| help       | No            | Yes                 | No        |
+| import     | Yes           | Yes                 | No        |
+| init-host  | No            | Yes                 | No        |
+| inuse      | No            | Yes                 | No        |
+| limits     | No            | Yes                 | No        |
+| list       | Yes           | Yes                 | Yes       |
+| migrate    | Yes           | No                  | No        |
+| package    | Yes           | Yes                 | Yes       |
+| promote    | No            | Yes                 | No        |
+| rcboot     | No            | Yes                 | No        |
+| rcshutdown | No            | Yes                 | No        |
+| record     | No            | Yes                 | No        |
+| reset      | No            | Yes                 | No        |
+| restart    | Yes           | Yes                 | Yes       |
+| rollback   | Yes           | Yes                 | No        |
+| runtime    | No            | Yes                 | No        |
+| set        | Yes           | Yes                 | Yes       |
+| show       | No            | Yes                 | No        |
+| snaplist   | Yes           | Yes                 | No        |
+| snapremove | Yes           | Yes                 | No        |
+| snapshot   | Yes           | Yes                 | No        |
+| start      | Yes           | Yes                 | Yes       |
+| stop       | Yes           | Yes                 | Yes       |
+| uncap      | No            | Yes                 | No        |
+| update     | Yes           | Yes                 | No        |
+| upgrade    | Yes           | Yes                 | No        |
+| version    | No            | Yes                 | No        |
 
 ## Iocage Versions --help output
 
