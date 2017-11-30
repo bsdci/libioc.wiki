@@ -1,7 +1,7 @@
 | feature    | iocage_legacy       | python-iocage      | libiocage          | planned    |
 |------------|---------------------|--------------------|--------------------|------------|
 | activate   | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
-| cap        | :white_check_mark:  | :x:                | :x:                | :-1:, set will live-update |
+| cap        | :white_check_mark:  | :x:                | :x:                | :-1:, `set` will live-update |
 | chroot     | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, security risk        |
 | clean      | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, too dangerous        |
 | clone      | :white_check_mark:  | :white_check_mark: | :x:                | :+1:       |
