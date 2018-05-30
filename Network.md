@@ -31,6 +31,15 @@ ioc start jail-a,jail-b
 
 Jails that are connected to the same bridge device may steal each others IP addresses or claim to have a different Mac address by changing the interface parameters from within the jail. This can be mitigated by inserting another bridge device in between the host bridge and the jails epair device. IPFW is then configured to whitelist the jails IP and Mac pair in both directions on layer 2.
 
+#### Host Configuration
+```sh
+sysctl net.link.ether.ipfw=1
+sysrc firewall_enable=YES
+sysrc firewall_type=open
+service ipfw start
+```
+
+#### Jail Configuration
 Secure VNET can be enabled by using `::` as interface/bridge delimiter. For example:
 
 ```sh
