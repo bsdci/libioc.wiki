@@ -27,6 +27,18 @@ ioc set vnet=on interfaces="vnet0:bridge0" ip4_addr="vnet0|10.23.42.3/24" defaul
 ioc start jail-a,jail-b
 ```
 
+### Secure VNET
+
+Jails that are connected to the same bridge device may steal each others IP addresses or claim to have a different Mac address by changing the interface parameters from within the jail. This can be mitigated by inserting another bridge device in between the host bridge and the jails epair device. IPFW is then configured to whitelist the jails IP and Mac pair in both directions on layer 2.
+
+Secure VNET can be enabled by using `::` as interface/bridge delimiter. For example:
+
+```sh
+ifconfig bridge0 create
+ifconfig bridge0 10.23.42.1/24
+ioc create -b -n myjail vnet=on interfaces="vnet0::bridge0" ip4_addr="vnet0|10.23.42.2/24" defaultrouter="10.23.42.1"
+```
+
 ## Non-VNET (default)
 
 Whenever a Jail is started with `vnet=off` configuration property. Iocage forwards the `ip4_addr` and `ip6_addr` configuration properties to the [jail command](https://www.freebsd.org/cgi/man.cgi?jail), so that the network configuration is similar to VNET. When using this network mode jails can list all existing host interfaces.
