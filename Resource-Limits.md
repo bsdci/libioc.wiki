@@ -9,6 +9,8 @@ To limit jails or jail process resources the host needs to have the `kern.racct`
 	reboot
 ```
 
+Resource limits affecting the whole jail are compatible with other variants of iocage, but can also be set to constrain individual processes within the jail.
+
 Available Resource Limits
 -------------------------
 
@@ -21,4 +23,10 @@ A jails memory consumption can be limited to not exceed 128M by setting the `vcp
 
 ```sh
 ioc create -b -n limited-jail vcpu=vmem:deny=128M/jail
+```
+
+The same resource limit can be set at any later time by using the `ioc set` command:
+
+```sh
+ioc set vcpu=vmem:deny=128M/jail limited-jail
 ```
