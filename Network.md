@@ -33,9 +33,9 @@ Jails that are connected to the same bridge device may steal each others IP addr
 
 #### Host Configuration
 ```sh
-sysctl net.link.ether.ipfw=1
-sysrc firewall_enable=YES
 sysrc firewall_type=open
+sysrc firewall_enable=YES
+sysctl net.link.ether.ipfw=1
 service ipfw start
 ```
 
