@@ -20,8 +20,8 @@ Like previous iocage versions, libiocage comes with support for VNET/VIMAGE. In 
 ```sh
 ifconfig bridge0 create
 ifconfig bridge0 10.23.42.1/24
-ioc create -b -n jail-a
-ioc create -b -n jail-b
+ioc create jail-a
+ioc create jail-b
 ioc set vnet=on interfaces="vnet0:bridge0" ip4_addr="vnet0|10.23.42.2/24" defaultrouter="10.23.42.1" jail-a
 ioc set vnet=on interfaces="vnet0:bridge0" ip4_addr="vnet0|10.23.42.3/24" defaultrouter="10.23.42.1" jail-b
 ioc start jail-a,jail-b
@@ -46,7 +46,7 @@ Secure VNET can be enabled by using `::` as interface/bridge delimiter. For exam
 ```sh
 ifconfig bridge0 create
 ifconfig bridge0 10.23.42.1/24
-ioc create -b -n myjail vnet=on interfaces="vnet0::bridge0" ip4_addr="vnet0|10.23.42.2/24" defaultrouter="10.23.42.1"
+ioc create myjail vnet=on interfaces="vnet0::bridge0" ip4_addr="vnet0|10.23.42.2/24" defaultrouter="10.23.42.1"
 ```
 
 ## Non-VNET (default)
@@ -56,7 +56,7 @@ Whenever a Jail is started with `vnet=off` configuration property. Iocage forwar
 ### Example
 
 ```sh
-ioc create -b -n non-vnet-jail
+ioc create non-vnet-jail
 ioc set vnet=off ip4_addr="em0|10.1.1.10/24" non-vnet-jail
 ioc start non-vnet-jail
 ```
