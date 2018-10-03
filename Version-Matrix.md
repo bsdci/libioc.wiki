@@ -23,10 +23,11 @@
 | limits     | :white_check_mark:  | :x:                | :x:                | :-1:, done with `get`/`set` ||
 | list       | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
 | migrate    | :x:                 | :white_check_mark: | :x:                | :+1:       |
-| package    | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec pkg` instead   |
+| package    | :white_check_mark:  | :x:                | :x:                | :-1:       |
+| pkg        | :white_check_mark:  | :white_check_mark: | :x:                | :-1:, `exec pkg` instead   |
 | promote    | :white_check_mark:  | :x:                | :x:                | :+1:, required for `clone` |
-| rcboot     | :white_check_mark:  | :x:                | :vs:               | `start --rc`  |
-| rcshutdown | :white_check_mark:  | :x:                | :vs:               | `stop --rc`   |
+| rcboot     | :white_check_mark:  | :vs:               | :vs:               | `start --rc`  |
+| rcshutdown | :white_check_mark:  | :vs:               | :vs:               | `stop --rc`   |
 | record     | :white_check_mark:  | :x:                | :x:                | :-1:       |
 | reset      | :white_check_mark:  | :x:                | :x:                | :-1:       |
 | restart    | :white_check_mark:  | :white_check_mark: | :white_check_mark: |            |
