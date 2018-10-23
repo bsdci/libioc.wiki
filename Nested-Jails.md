@@ -37,7 +37,7 @@ nested-host # pkg install -y git-lite
 nested-host # git clone https://github.com/iocage/libiocage
 nested-host # cd libiocage/
 nested-host # make install
-nested-host # sysrc ioc_dataset_ioc="root/jailed/iocage"
+nested-host # sysrc ioc_dataset_ioc="zroot/jailed/iocage"
 nested-host # ioc fetch -r 11.1-RELEASE
 nested-host # ioc create -b -n nested-jail
 nested-host # ...
